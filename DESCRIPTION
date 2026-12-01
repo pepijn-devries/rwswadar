@@ -1,0 +1,36 @@
+Package: rwswadar
+Title: Access Water Quality and Quantity Information from the RWS WADAR
+    Database
+Version: 0.0.0.9000
+Authors@R:
+    c(
+      person("Pepijn", "de Vries",
+             role = c("aut", "cre"),
+             email = "pepijn.devries@outlook.com",
+             comment = c(ORCID = "0000-0002-7961-6646")),
+      person("Marinka", "van Puijenbroek",
+             role = c("aut"),
+             comment = c(ORCID = "0000-0003-1237-6403"))
+    )
+Description: A wrapper for the 'Swagger Application Programming Interface'
+    that serves data from the WADAR database of Rijkswaterstaat (RWS).
+    More information on <https://www.rijkswaterstaat.nl/water/waterdata>.
+Depends:
+    R (>= 4.1.0)
+Imports:
+    dplyr,
+    httr2,
+    lubridate,
+    rlang,
+    tidyr
+License: GPL (>= 3)
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+Config/roxygen2/version: 8.1.0
+Collate: 
+    'globals.R'
+    'catalogus.R'
+    'check.R'
+    'docs.R'
+    'observation.R'
+    'rwswadar-package.R'
