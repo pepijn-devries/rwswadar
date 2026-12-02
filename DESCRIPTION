@@ -14,7 +14,7 @@ Authors@R:
     )
 Description: A wrapper for the 'Swagger Application Programming Interface'
     that serves data from the WADAR database of Rijkswaterstaat (RWS).
-    More information on <https://www.rijkswaterstaat.nl/water/waterdata>.
+    More information at <https://www.rijkswaterstaat.nl/water/waterdata>.
 Depends:
     R (>= 4.1.0)
 Imports:
@@ -27,6 +27,7 @@ Suggests:
     leaflet
 License: GPL (>= 3)
 Encoding: UTF-8
+Language: en-GB
 Roxygen: list(markdown = TRUE)
 Config/roxygen2/version: 8.1.0
 Collate: 

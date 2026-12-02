@@ -6,7 +6,7 @@
 \alias{rwswadar-package}
 \title{rwswadar: Access Water Quality and Quantity Information from the RWS WADAR Database}
 \description{
-A wrapper for the 'Swagger Application Programming Interface' that serves data from the WADAR database of Rijkswaterstaat (RWS). More information on \url{https://www.rijkswaterstaat.nl/water/waterdata}.
+A wrapper for the 'Swagger Application Programming Interface' that serves data from the WADAR database of Rijkswaterstaat (RWS). More information at \url{https://www.rijkswaterstaat.nl/water/waterdata}.
 }
 \author{
 \strong{Maintainer}: Pepijn de Vries \email{pepijn.devries@outlook.com} (\href{https://orcid.org/0000-0002-7961-6646}{ORCID})
