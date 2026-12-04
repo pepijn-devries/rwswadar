@@ -15,7 +15,7 @@ rws_get_observation(AquoMetadataLijst, Locatie, Periode, raw = FALSE, ...)
 
   A named `vector` of codes to filter results. Allowed names and
   accompanying values can be listed with
-  `rws_get_catalogue(Grootheden = TRUE)$AquoMetadataLijst`.
+  `rws_get_catalogue(Grootheden = TRUE)$AquoJoined`.
 
 - Locatie:
 
@@ -42,7 +42,7 @@ rws_get_observation(AquoMetadataLijst, Locatie, Periode, raw = FALSE, ...)
   `LocatieLijst`
 
   :   A `vector` of location codes. A list of valid codes can be
-      obtained with `rws_get_catalogue()$LocatieLijst`
+      obtained with `rws_get_catalogue(join = FALSE)$LocatieLijst`
 
 ## Value
 

@@ -50,7 +50,7 @@ period.</p>
 <dl><dt id="arg-aquometadatalijst">AquoMetadataLijst<a class="anchor" aria-label="anchor" href="#arg-aquometadatalijst"></a></dt>
 <dd><p>A named <code>vector</code> of codes to filter results.
 Allowed names and accompanying values can be listed with
-<code>rws_get_catalogue(Grootheden = TRUE)$AquoMetadataLijst</code>.</p></dd>
+<code>rws_get_catalogue(Grootheden = TRUE)$AquoJoined</code>.</p></dd>
 
 
 <dt id="arg-locatie">Locatie<a class="anchor" aria-label="anchor" href="#arg-locatie"></a></dt>
@@ -73,7 +73,7 @@ is coerced to a <code>data.frame</code>, making it easier to use.</p></dd>
 <dt id="arg--">...<a class="anchor" aria-label="anchor" href="#arg--"></a></dt>
 <dd><p>Arguments passed on to <code><a href="rws_check.html">rws_check</a></code></p><dl><dt><code>LocatieLijst</code></dt>
 <dd><p>A <code>vector</code> of location codes. A list of valid codes
-can be obtained with <code>rws_get_catalogue()$LocatieLijst</code></p></dd>
+can be obtained with <code>rws_get_catalogue(join = FALSE)$LocatieLijst</code></p></dd>
 
 
 </dl></dd>

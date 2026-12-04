@@ -26,6 +26,7 @@ rws_get_catalogue(
   WaardeBewerkingsmethoden = FALSE,
   ProcesTypes = FALSE,
   simplify = TRUE,
+  join = simplify,
   ...
 )
 ```
@@ -46,6 +47,11 @@ rws_get_catalogue(
   A `logical` value. If set to `FALSE` the results will be returned as a
   nested named `list`. When set to `TRUE`, the information will be
   structured into `data.frame`s where possible.
+
+- join:
+
+  A `logical` value. If `TRUE` it will join 'Location' and 'Metadata'
+  into a single table. This argument is ignored if `simplify=FALSE`.
 
 - ...:
 

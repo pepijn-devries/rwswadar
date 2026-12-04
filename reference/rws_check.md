@@ -15,12 +15,12 @@ rws_check(AquoMetadataLijst, LocatieLijst, Periode, ...)
 
   A named `vector` of codes to filter results. Allowed names and
   accompanying values can be listed with
-  `rws_get_catalogue(Grootheden = TRUE)$AquoMetadataLijst`.
+  `rws_get_catalogue(Grootheden = TRUE)$AquoJoined`.
 
 - LocatieLijst:
 
   A `vector` of location codes. A list of valid codes can be obtained
-  with `rws_get_catalogue()$LocatieLijst`
+  with `rws_get_catalogue(join = FALSE)$LocatieLijst`
 
 - Periode:
 

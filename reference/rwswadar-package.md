@@ -4,6 +4,12 @@ A wrapper for the 'Swagger Application Programming Interface' that
 serves data from the WADAR database of Rijkswaterstaat (RWS). More
 information at <https://www.rijkswaterstaat.nl/water/waterdata>.
 
+## See also
+
+Useful links:
+
+- <https://pepijn-devries.github.io/rwswadar/>
+
 ## Author
 
 **Maintainer**: Pepijn de Vries <pepijn.devries@outlook.com>
