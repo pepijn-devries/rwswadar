@@ -11,7 +11,7 @@
 #' @export
 rws_show_locations <- function(...) {
   
-  catalog <- rws_get_catalogue()
+  catalog <- rws_get_catalogue(join = FALSE)
   
   if (requireNamespace("leaflet")) {
     

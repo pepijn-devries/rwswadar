@@ -1,7 +1,7 @@
 Package: rwswadar
 Title: Access Water Quality and Quantity Information from the RWS WADAR
     Database
-Version: 0.0.0.9001
+Version: 0.0.0.9002
 Authors@R:
     c(
       person("Pepijn", "de Vries",
