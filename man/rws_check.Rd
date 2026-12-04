@@ -9,10 +9,10 @@ rws_check(AquoMetadataLijst, LocatieLijst, Periode, ...)
 \arguments{
 \item{AquoMetadataLijst}{A named \code{vector} of codes to filter results.
 Allowed names and accompanying values can be listed with
-\code{rws_get_catalogue(Grootheden = TRUE)$AquoMetadataLijst}.}
+\code{rws_get_catalogue(Grootheden = TRUE)$AquoJoined}.}
 
 \item{LocatieLijst}{A \code{vector} of location codes. A list of valid codes
-can be obtained with \code{rws_get_catalogue()$LocatieLijst}}
+can be obtained with \code{rws_get_catalogue(join = FALSE)$LocatieLijst}}
 
 \item{Periode}{A vector of two values: a start datetime and end datetime.
 The vector can consist of any type that can be converted into a datetime

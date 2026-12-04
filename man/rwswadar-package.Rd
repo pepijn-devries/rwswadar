@@ -8,6 +8,13 @@
 \description{
 A wrapper for the 'Swagger Application Programming Interface' that serves data from the WADAR database of Rijkswaterstaat (RWS). More information at \url{https://www.rijkswaterstaat.nl/water/waterdata}.
 }
+\seealso{
+Useful links:
+\itemize{
+  \item \url{https://pepijn-devries.github.io/rwswadar/}
+}
+
+}
 \author{
 \strong{Maintainer}: Pepijn de Vries \email{pepijn.devries@outlook.com} (\href{https://orcid.org/0000-0002-7961-6646}{ORCID})
 

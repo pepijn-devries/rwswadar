@@ -9,7 +9,7 @@ rws_get_observation(AquoMetadataLijst, Locatie, Periode, raw = FALSE, ...)
 \arguments{
 \item{AquoMetadataLijst}{A named \code{vector} of codes to filter results.
 Allowed names and accompanying values can be listed with
-\code{rws_get_catalogue(Grootheden = TRUE)$AquoMetadataLijst}.}
+\code{rws_get_catalogue(Grootheden = TRUE)$AquoJoined}.}
 
 \item{Locatie}{A location code. A overview of valid codes
 can be obtained with \code{rws_get_catalogue()$LocatieLijst}}
@@ -26,7 +26,7 @@ is coerced to a \code{data.frame}, making it easier to use.}
   Arguments passed on to \code{\link{rws_check}}
   \describe{
     \item{\code{LocatieLijst}}{A \code{vector} of location codes. A list of valid codes
-can be obtained with \code{rws_get_catalogue()$LocatieLijst}}
+can be obtained with \code{rws_get_catalogue(join = FALSE)$LocatieLijst}}
   }}
 }
 \value{
