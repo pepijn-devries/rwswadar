@@ -7,6 +7,9 @@
 
 [![Lifecycle:
 experimental](https://img.shields.io/badge/lifecycle-experimental-orange.svg)](https://lifecycle.r-lib.org/articles/stages.html#experimental)
+[![R-CMD-check](https://github.com/pepijn-devries/rwswadar/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/pepijn-devries/rwswadar/actions/workflows/R-CMD-check.yaml)
+[![csquares status
+badge](https://pepijn-devries.r-universe.dev/badges/rwswadar)](https://pepijn-devries.r-universe.dev/rwswadar)
 <!-- badges: end -->
 
 A wrapper for the [‘Swagger Application Programming
@@ -22,6 +25,12 @@ You can install the development version of rwswadar from
 ``` r
 # install.packages("pak")
 pak::pak("pepijn-devries/rwswadar")
+```
+
+or from R-Universe with:
+
+``` r
+install.packages("rwswadar", repos = c('https://pepijn-devries.r-universe.dev', 'https://cloud.r-project.org'))
 ```
 
 ## Example

@@ -24,6 +24,7 @@ rws_get_catalogue(
   WaardeBewerkingsmethoden = FALSE,
   ProcesTypes = FALSE,
   simplify = TRUE,
+  join = simplify,
   ...
 )
 }
@@ -34,6 +35,9 @@ be included in the response. If not, it will be ignored.}
 \item{simplify}{A \code{logical} value. If set to \code{FALSE} the results will be
 returned as a nested named \code{list}. When set to \code{TRUE}, the information will
 be structured into \code{data.frame}s where possible.}
+
+\item{join}{A \code{logical} value. If \code{TRUE} it will join 'Location' and
+'Metadata' into a single table. This argument is ignored if \code{simplify=FALSE}.}
 
 \item{...}{Ignored.}
 }

@@ -1,0 +1,10 @@
+url: https://pepijn-devries.github.io/rwswadar/
+template:
+  bootstrap: 5
+authors:
+  Pepijn de Vries:
+    href: https://github.com/pepijn-devries/
+    html: '<img src="https://avatars.githubusercontent.com/u/13707449" class="d-inline-block align-middle me-2" style="width: 62px; height: 62px; border-radius: 50%" alt="Pepijn de Vries"/> Pepijn de Vries'
+  Marinka van Puijenbroek:
+    href: https://github.com/MarinkavP/
+    html: '<img src="https://avatars.githubusercontent.com/u/36509693" class="d-inline-block align-middle me-2" style="width: 62px; height: 62px; border-radius: 50%" alt="Marinka van Puijenbroek"/> Marinka van Puijenbroek'

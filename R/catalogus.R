@@ -8,6 +8,8 @@
 #' @param simplify A `logical` value. If set to `FALSE` the results will be
 #' returned as a nested named `list`. When set to `TRUE`, the information will
 #' be structured into `data.frame`s where possible.
+#' @param join A `logical` value. If `TRUE` it will join 'Location' and
+#' 'Metadata' into a single table. This argument is ignored if `simplify=FALSE`.
 #' @param ... Ignored.
 #' @returns Returns a `list`. If `simplify=TRUE` it will contain `data.frame`s.
 #' @examples
@@ -36,6 +38,7 @@ rws_get_catalogue <- function(
     WaardeBewerkingsmethoden = FALSE,
     ProcesTypes = FALSE,
     simplify = TRUE,
+    join = simplify,
     ...) {
   CatalogusFilter <- as.list(environment())
   CatalogusFilter[["simplify"]] <- NULL
@@ -65,6 +68,27 @@ rws_get_catalogue <- function(
         x[["data"]]
       } else x
     })
+    
+    if (join) {
+      result$AquoJoined <-
+        dplyr::left_join(
+          result$AquoMetadataLocatieLijst,
+          result$LocatieLijst,
+          "Locatie_MessageID"
+        ) |>
+        dplyr::rename(
+          Code_Locatie = "Code",
+          Naam_Locatie = "Naam",
+          Omschrijving_Locatie = "Omschrijving"
+        ) |>
+        dplyr::left_join(
+          result$AquoMetadataLijst,
+          c(AquoMetaData_MessageID = "AquoMetadata_MessageID")
+        )
+      result$AquoMetadataLijst <- NULL
+      result$AquoMetadataLocatieLijst <- NULL
+      result$LocatieLijst <- NULL
+    }
   }
   result
 }

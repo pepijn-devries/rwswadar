@@ -1,7 +1,7 @@
 Package: rwswadar
 Title: Access Water Quality and Quantity Information from the RWS WADAR
     Database
-Version: 0.0.0.9000
+Version: 0.0.0.9001
 Authors@R:
     c(
       person("Pepijn", "de Vries",
@@ -38,3 +38,4 @@ Collate:
     'locations.R'
     'observation.R'
     'rwswadar-package.R'
+URL: https://pepijn-devries.github.io/rwswadar/
