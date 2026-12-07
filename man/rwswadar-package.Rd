@@ -12,6 +12,8 @@ A wrapper for the 'Swagger Application Programming Interface' that serves data f
 Useful links:
 \itemize{
   \item \url{https://pepijn-devries.github.io/rwswadar/}
+  \item \url{https://github.com/pepijn-devries/rwswadar/}
+  \item Report bugs at \url{https://github.com/pepijn-devries/rwswadar/issues}
 }
 
 }
