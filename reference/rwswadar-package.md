@@ -10,6 +10,10 @@ Useful links:
 
 - <https://pepijn-devries.github.io/rwswadar/>
 
+- <https://github.com/pepijn-devries/rwswadar/>
+
+- Report bugs at <https://github.com/pepijn-devries/rwswadar/issues>
+
 ## Author
 
 **Maintainer**: Pepijn de Vries <pepijn.devries@outlook.com>

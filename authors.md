@@ -14,14 +14,17 @@
 
 ## Citation
 
+Source:
+[`DESCRIPTION`](https://github.com/pepijn-devries/rwswadar/blob/main/DESCRIPTION)
+
 de Vries P, van Puijenbroek M (2026). *rwswadar: Access Water Quality
 and Quantity Information from the RWS WADAR Database*. R package version
-0.0.0.9002, <https://pepijn-devries.github.io/rwswadar/>.
+0.0.0.9003, <https://pepijn-devries.github.io/rwswadar/>.
 
     @Manual{,
       title = {rwswadar: Access Water Quality and Quantity Information from the RWS WADAR Database},
       author = {Pepijn {de Vries} and Marinka {van Puijenbroek}},
       year = {2026},
-      note = {R package version 0.0.0.9002},
+      note = {R package version 0.0.0.9003},
       url = {https://pepijn-devries.github.io/rwswadar/},
     }
